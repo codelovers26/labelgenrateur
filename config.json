@@ -1,0 +1,17 @@
+{
+  "csv_path": "C:\\Users\\pc\\Desktop\\27-04-2026\\hind\\hind.csv",
+  "images_folder": "C:\\Users\\pc\\Desktop\\27-04-2026\\hind",
+  "ticket_path": "C:\\Users\\pc\\Desktop\\ZamzamV6\\Ticket Mall petite.ai",
+  "design": "MALL PETIT",
+  "paper_size": "A3",
+  "total_qty": 26,
+  "cols": 5,
+  "rows": 7,
+  "template_name": "template_mall.ai",
+  "page_w_mm": 420,
+  "page_h_mm": 297,
+  "duplicate_on_page": false,
+  "cap_cols": null,
+  "cap_rows": null,
+  "design_key": "mall"
+}
